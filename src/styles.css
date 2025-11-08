@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.card { @apply bg-white dark:bg-slate-900 rounded-xl shadow-soft p-4; }
+.btn  { @apply px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm; }
+.link { @apply text-primary hover:underline; }

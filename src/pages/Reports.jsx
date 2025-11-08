@@ -1,0 +1,1 @@
+export default function Reports(){return (<div className='card'><h2 className='font-semibold text-lg mb-2'>Reports</h2><p className='text-slate-500 text-sm'>Download compliance & payroll reports.</p></div>)}

@@ -1,0 +1,1 @@
+export default function Wellbeing(){return (<div className='card'><h2 className='font-semibold text-lg mb-2'>Wellbeing</h2><p className='text-slate-500 text-sm'>Charts & burnout risk here.</p></div>)}
